@@ -18,6 +18,7 @@ here you can find ongoing homework assignments and projects and useful links for
 Links and IDE/text editors:
 ----------
 www.repl.it (online IDE)
+
 Visual Studio Code (text editor)
 
 https://open.cs.uwaterloo.ca/python-from-scratch/ (python course)
